@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            zoom: 0.8;
+            margin-top: 50px;
+        }
+        .top{
+            margin-top: 30px;
+            text-align: center;
+            padding: 10px;
+            font-size: 55px;
+            text-decoration: underline;
+            margin-bottom: 30px;
+            scroll-margin-top: 80px;
+        }
+        .st{
+            background-color: rgba(238, 220, 248, 0.675);
+            display: flex;
+            height: 850px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        .info{
+            height: 100vh;
+            width: 100vh;
+            margin-top: 0;
+        }
+        .name1{
+            font-size: 72px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 30px;
+            margin-top: 150px;
+            margin-bottom: 0px;
+        }
+        h3{
+            color:rgb(116, 114, 114);
+            font-size: 42px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 30px;
+        }
+        h5{
+            font-size: 36px;
+            margin-left: 30px;
+        }
+        .skills{
+            display: flex;
+            gap: 30px;
+            margin-left: 30px;
+        }
+        .skill{
+            font-size: 22px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-style: bold;
+            background-color: rgb(190, 133, 239);
+            width: 150px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 15px;
+            border-radius: 42%;
+            color: white;
+            font-weight: 500;
+        }
+        #pro{
+            display: flex;
+            justify-content: space-around;
+        }
+        .Box{
+            margin-top: 47px;
+            border: 12px double rgb(211, 131, 238);
+            border-radius: 10%;
+            background-color: rgb(255, 255, 255);
+            height: 750px;
+            width: 550px;
+            transition: 0.5s;
+        }
+        .Box:hover{
+            height: 775px;
+            width: 600px;
+        }
+        .IMG{
+            height: 300px;
+            width: 450px;
+            border-radius: 10%;
+            margin-left: 45px;
+            margin-top: 35px;
+            border: 5px solid rgb(211, 131, 238);
+            position: relative;
+        }
+        .Heading{
+            padding-left: 110px;
+            font-family: "Brush Script MT", "Apple Chancery", "Lucida Handwriting", cursive;
+            color:rgb(182, 2, 191);
+            margin-bottom: 0;
+        }
+        .Para{
+            font-size: 25px;
+            text-align: center;
+        }
+        .panel{
+            margin-top: 40px;
+            border: 8px inset rgb(195, 69, 195);
+            background-color: rgb(255, 255, 255);
+            height: 220px;
+            width: auto;
+            transition: 0.5s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .panel:hover{
+            height: 270px;
+            width: auto;
+            margin-top:10px;
+            justify-content: center;
+            align-items: center;
+        }
+        #edu{
+            display: flex;
+            flex-direction: column;
+        }
+        .panelHeading{
+            text-align: center;
+            font-size: 36px;
+            font-style: oblique;
+            background: linear-gradient(to right, #ff00e1, #1224f3);
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent;
+        }
+        .myPic{
+            width: 500px;
+            margin-top: 190px;
+            margin-left: 350px;
+            border-radius: 50%;
+            border: 10px dotted rgb(173, 71, 220) ;
+        }
+        #contactpage {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* left = boxes | right = form */
+        align-items: start;
+        padding: 40px;
+        background-color: rgba(238, 220, 248, 0.675);
+        border-radius: 20px;
+        gap: 30px;
+            }
+
+        .contact-left {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        } 
+
+        .contact-right {
+        background-color: rgb(247, 230, 255);
+        padding: 30px;
+        border-radius: 20px;
+        margin-top: 20px;
+        border: 6px solid rgb(255, 255, 255);
+        height: 750px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+
+        .contact-right form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        }
+        .contact-right label{
+            font-size: 35px;
+        }
+        .contact-right textarea {
+        width: 100%;
+        padding: 10px;
+        border: 2px solid #d6b3f8;
+        border-radius: 10px;
+        background-color: white;
+        font-size: 16px;
+        transition: 0.5s;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        }
+        .text{
+            height: 50px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+            font-size: 20px;
+        }
+
+        .contact-right textarea:focus {
+        outline: none;
+        border-color: #bc6ee7;
+        box-shadow: 0 0 5px #c26af2;
+        }
+
+        .text:focus {
+        outline: none;
+        border-color: #bc6ee7;
+        box-shadow: 0 0 5px #c26af2;
+        }
+
+        .contact-right button {
+        background-color: #d77be8;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+        font-size: 20px;
+        }
+
+        .contactBox{ 
+        width: 700px; 
+        background-color: rgb(232, 190, 255); 
+        height: 200px; 
+        border-radius: 20%; 
+        margin: 40px; 
+        margin-left: 120px; 
+        border: 6px solid rgb(255, 255, 255); 
+        transition: 0.5s; 
+        display: flex; 
+        flex-direction: column; 
+        justify-content: center; 
+        align-items: center; } 
+        
+        .contactBox:hover{ 
+        height: 250px; 
+        width: 750px; 
+        justify-content: center; 
+        align-items: center; } 
+        
+        .contactTitle{ 
+        margin-top: 50px; 
+        text-align: center; 
+        color: rgb(105, 47, 223); 
+        justify-content: center; 
+        align-items: center; } 
+        
+        .contactLink{ 
+        text-align: center; 
+    }
+
+.contact-right button:hover {
+  background-color: #c05bdc;
+}
+
+         nav {
+      background-color: #a36ad8;
+      padding: 0px 0px;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between; 
+      position: fixed; 
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1;
+    }
+    nav .logo {
+      font-size: 55px;
+      font-weight: bold;
+      color: white;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li a {
+      text-decoration: none;
+      margin-right: 20px;
+      color: rgb(244, 242, 246);
+      font-weight: bold;
+      transition: color 0.3s ease;
+      font-size: 40px;
+    }
+     nav ul li a:hover {
+      color: #ffe066;
+    }
+    </style>
+</head>
+<body>
+    <h1 class="top" id="home"> HOME </h1>
+    <div class="st">
+    <div class="info">
+    <h1 class="name1">Hello, I'm  <span style="color:blueviolet"><em>Truvee Urankar</em></span></h1>
+    <h3>First year student at Scaler School of Technology</h3>
+    <h5>I'm a driven learner with a strong foundation in problem-solving, coding, and creative exploration. From tackling challenging JEE concepts to building interactive web projects, I enjoy turning curiosity into skills and ideas into reality.</h5>
+    <div class="skills">
+        <p class="skill">HTML</p>
+        <p class="skill">CSS</p>
+        <p class="skill"> JAVA</p>
+        <p class="skill">LINUX</p>
+    </div>
+    </div>
+    <div><img src="https://media.licdn.com/dms/image/v2/D5603AQGuWrCP8B4fFA/profile-displayphoto-crop_800_800/B56ZkgboZeHcAI-/0/1757185744795?e=1762387200&v=beta&t=SuHw1kZFwqZ8owECA8RigovqC8-0Tr88reqEFZanceo" alt="Picture" class="myPic"></div>
+
+</div>
+<h1 class="top" id="projects">PROJECTS</h1>
+<div class="st" id="pro">
+    <div class="Box" id="wheel"> <img src="https://images.pexels.com/photos/11407025/pexels-photo-11407025.jpeg" class="IMG">
+    <h1 class="Heading">Ferris Wheel in CSS</h1>
+<p class="Para">This project is a Ferris wheel built using HTML and CSS. The design features a large rotating wheel with multiple cabins attached around its circumference. Both the wheel and the cabins move smoothly, creating a visually pleasing and realistic animation effect. The cabins appear to swing naturally as the wheel turns, giving the project a dynamic and engaging look. It’s a fun way to combine CSS animations & transformations to build an interactive visual.</p>
+</div>
+    <div class="Box" id="planet"><img src="https://media.istockphoto.com/id/182792016/photo/solar-system.jpg?s=612x612&w=0&k=20&c=zzdw1BE3GjWcHyxiIeDlMiGqCyBnvdaJDwZCIX4h18s=" class="IMG">
+    <h1 class="Heading">Solar System in CSS</h1>
+<p class="Para">This project is a Solar System built using HTML and CSS. The animation features the Sun at the center with planets orbiting around it in circular paths. Each planet also spins on its own axis, creating a realistic and engaging effect. The combination of CSS animations and transformations brings the Solar System to life, making it both visually appealing and educational. It’s a creative way to represent space motion using only front-end technologies.</p>
+</div> 
+    <div class="Box" id="form"> <img class="IMG" src="https://t3.ftcdn.net/jpg/01/06/57/52/360_F_106575295_v1tOmw6f8vq4Qq8TU3m3kvBOos8kuwyf.jpg">
+    <h1 class="Heading">Dynamic forms in HTML</h1>
+    <p class="Para">Forms are a powerful way to communicate with users, and well-designed ones make interactions smooth and trustworthy. Using just HTML for structure and CSS for styling, dynamic forms can adapt to user input, stay clean, and look professional—making them both functional and visually engaging. This combination ensures forms are both user-friendly and aesthetically pleasing, making them an essential part of modern web design.</p>
+    </div>
+</div>
+<h1 class="top" id="education">EDUCATION</h1>
+<div class="st" id="edu">
+    <div class="panel">
+        <h1 class="panelHeading">Orchids International School</h1>
+        <h2 style="text-align: center; margin:0px;">CGPA: 9.1</h2>
+        <h2 style="text-align: center; margin:20px;">Year: 2022-2023</h2>
+        <h2 style="text-align: center; margin:0px;">Rank: 2nd</h2>
+    </div>
+    <div class="panel">
+        <h1 class="panelHeading">Resonance Jr. College</h1>
+        <h2 style="text-align: center; margin:0px;">CGPA: 9.5</h2>
+        <h2 style="text-align: center; margin:20px;">Year: 2023-2025</h2>
+        <h2 style="text-align: center; margin:0px;">Rank: 1st</h2>
+    </div>
+    <div class="panel">
+        <h1 class="panelHeading">Scaler School of Technology</h1>
+        <h2 style="text-align: center; margin:0px;">CGPA: 9.3</h2>
+        <h2 style="text-align: center; margin:20px;">Year: 2025-2029</h2>
+        <h2 style="text-align: center; margin:0px;">Rank: 1st</h2>
+    </div>
+</div>
+<h1 class="top" id="contact">CONTACT</h1>
+<div class="st" id="contactpage">
+  <div class="contact-left">
+    <div id="linkdln" class="contactBox">
+      <h1 class="contactTitle"> Reach out on LinkedIn: </h1>
+      <h2 class="contactLink">
+        <a href="https://www.linkedin.com/in/truvee-urankar-b47a1137a/">Click here to visit LinkedIn</a>
+      </h2>
+    </div>
+
+    <div id="instagram" class="contactBox">
+      <h1 class="contactTitle"> Reach out on Instagram: </h1>
+      <h2 class="contactLink">
+        <a href="#">Click here to visit Instagram</a>
+      </h2>
+    </div>
+
+    <div id="gmail" class="contactBox">
+      <h1 class="contactTitle"> Reach out on Gmail: </h1>
+      <h2 class="contactLink">
+        <a href="mailto:truvee.25bcs10542@sst.scaler.com">truvee.25bcs10542@sst.scaler.com</a>
+      </h2>
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <h2 style="text-align:center; font-size: 40px;">Let's Connect!</h2>
+    <form>
+      <label>Your Name:</label>
+      <input type="text" placeholder="Truvee" class="text">
+
+      <label>Email:</label>
+      <input type="email" placeholder="you@example.com" class="text">
+
+      <label>Message:</label>
+      <textarea rows="4"></textarea>
+
+      <button type="button">Send Message</button>
+    </form>
+  </div>
+</div>
+
+    <nav>
+    <div class="logo">My Portfolio &lt;3</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</body>
+</html>
